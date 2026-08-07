@@ -33,6 +33,9 @@ private:
     sf::ConvexShape m_value_up;
     sf::ConvexShape m_value_down;
 
+    sf::RectangleShape start_button;
+    sf::RectangleShape stop_button;
+
     struct ShapeInfo F_value_up_info{F_value_up, 0, 0};
     struct ShapeInfo F_value_down_info{F_value_down, 1, 0};
     struct ShapeInfo m_value_up_info{m_value_up, 2, 0};
