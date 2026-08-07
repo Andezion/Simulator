@@ -1,9 +1,18 @@
 #include "values.hpp"
 
 namespace {
-    void init_panel(sf::RectangleShape& panel, const RectInfo& info) {
+    void init_panel(sf::RectangleShape& panel, const RectInfo& info, int type) {
         panel.setSize(sf::Vector2f(info.size_x, info.size_y));
-        panel.setFillColor(sf::Color(194, 194, 182));
+
+        if (type == 0) {
+            panel.setFillColor(sf::Color(194, 194, 182));
+        } else if (type == 1) {
+            panel.setFillColor(sf::Color::Green);
+        } else {
+            panel.setFillColor(sf::Color::Red);
+        }
+        
+        
         panel.setPosition(info.pos_x, info.pos_y);
         panel.setOutlineColor(sf::Color::Black);
         panel.setOutlineThickness(1.0f);
@@ -42,8 +51,11 @@ namespace {
 }
 
 Values::Values(const RectInfo& F_info, const RectInfo& m_info, const RectInfo& start_info, const RectInfo& stop_info) {
-    init_panel(F_value, F_info);
-    init_panel(m_value, m_info);
+    init_panel(F_value, F_info, 0);
+    init_panel(m_value, m_info, 0);
+
+    init_panel(start_button, start_info, 1);
+    init_panel(stop_button, stop_info, 2);
 
     init_triangle_up(F_value_up, F_info);
     init_triangle_down(F_value_down, F_info);
