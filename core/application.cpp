@@ -25,8 +25,8 @@ Application::Application()
     RectInfo F_info{scale_100_x, scale_50_y, scale_100_x, scale_50_y};
     RectInfo m_info{scale_100_x, scale_50_y, scale_100_x, scale_100_y + scale_50_y};
 
-    RectInfo start_info{scale_50_x, scale_10_y * 2, scale_50_x, scale_100_y * 10};
-    RectInfo stop_info{scale_50_x, scale_10_y * 2, scale_100_x, scale_100_y * 10};    
+    RectInfo start_info{scale_100_x, scale_50_y, scale_10_x * 2, scale_100_y * 7};
+    RectInfo stop_info{scale_100_x, scale_50_y, scale_100_x + scale_10_x * 3 , scale_100_y * 7};    
 
     values.emplace(F_info, m_info, start_info, stop_info);
 
@@ -112,8 +112,10 @@ void Application::render() {
 
     main_frame->draw(window);
     main_frame->draw_grid(window);
+
     values->draw(window);
     rocket->draw(window);
+
     window.draw(text_F);
     window.draw(text_m);
     window.draw(input_F);

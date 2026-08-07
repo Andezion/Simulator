@@ -12,7 +12,8 @@ namespace {
             panel.setFillColor(sf::Color::Red);
         }
         
-        
+        panel.setFillColor(sf::Color(194, 194, 182));
+
         panel.setPosition(info.pos_x, info.pos_y);
         panel.setOutlineColor(sf::Color::Black);
         panel.setOutlineThickness(1.0f);
