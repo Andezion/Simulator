@@ -1,5 +1,6 @@
 #include "application.hpp"
 #include <SFML/Graphics/Font.hpp>
+#include <SFML/System/Vector2.hpp>
 namespace {
     constexpr unsigned window_width = 1200;
     constexpr unsigned window_height = 800;
@@ -7,6 +8,14 @@ namespace {
 
     float rocket_thrust = 100.0f;
     float rocket_mass = 10.0f;
+
+    void text_init(sf::Text &text, sf::Font &font, std::string input, int size, sf::Color color, sf::Vector2f pos) {
+        text.setFont(font);
+        text.setString(input);
+        text.setCharacterSize(size);
+        text.setFillColor(color);
+        text.setPosition(pos);
+    }
 }
 
 Application::Application()
@@ -38,14 +47,15 @@ Application::Application()
         // do smth plz
     }
 
-    text_F.setFont(font);
-    text_F.setString("F");
-    text_F.setCharacterSize(24);
-    text_F.setFillColor(sf::Color::Black);
-    text_F.setPosition(scale_100_x * 2 + scale_10_x * 3 / 2, scale_50_y + scale_10_y / 4 * 3);
+    text_init(text_F, font, "F", 24, sf::Color::Black, {scale_100_x * 2 + scale_10_x * 3 / 2, scale_50_y + scale_10_y / 4 * 3});
+    text_init(input_F);
+    // text_F.setFont(font);
+    // text_F.setString("F");
+    // text_F.setCharacterSize(24);
+    // text_F.setFillColor(sf::Color::Black);
+    // text_F.setPosition(scale_100_x * 2 + scale_10_x * 3 / 2, scale_50_y + scale_10_y / 4 * 3);
 
     input_F.setFont(font);
-    
     input_F.setString(std::format("{:.2f}", rocket_thrust));
     input_F.setCharacterSize(24);
     input_F.setFillColor(sf::Color::Black);
