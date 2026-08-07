@@ -1,5 +1,6 @@
 #include "application.hpp"
 #include <SFML/Graphics/Font.hpp>
+#include <SFML/Graphics/Text.hpp>
 #include <SFML/System/Vector2.hpp>
 namespace {
     constexpr unsigned window_width = 1200;
@@ -51,29 +52,8 @@ Application::Application()
     text_init(input_F, font, std::format("{:.2f}", rocket_thrust), 24, sf::Color::Black, {scale_100_x + scale_10_x, scale_50_y + scale_10_y / 4 * 3});
     text_init(text_m, font, "m", 24, sf::Color::Black, {scale_100_x * 2 + scale_10_x * 3 / 2, scale_100_y + scale_50_y + scale_10_y / 4 * 3});
     text_init(input_m, font, std::format("{:.2f}", rocket_mass), 24, sf::Color::Black, {scale_100_x + scale_10_x, scale_100_y + scale_50_y + scale_10_y / 4 * 3});
-    // text_F.setFont(font);
-    // text_F.setString("F");
-    // text_F.setCharacterSize(24);
-    // text_F.setFillColor(sf::Color::Black);
-    // text_F.setPosition(scale_100_x * 2 + scale_10_x * 3 / 2, scale_50_y + scale_10_y / 4 * 3);
-
-    // input_F.setFont(font);
-    // input_F.setString(std::format("{:.2f}", rocket_thrust));
-    // input_F.setCharacterSize(24);
-    // input_F.setFillColor(sf::Color::Black);
-    // input_F.setPosition(scale_100_x + scale_10_x, scale_50_y + scale_10_y / 4 * 3);
-
-    // text_m.setFont(font);
-    // text_m.setString("m");
-    // text_m.setCharacterSize(24);
-    // text_m.setFillColor(sf::Color::Black);
-    // text_m.setPosition(scale_100_x * 2 + scale_10_x * 3 / 2, scale_100_y + scale_50_y + scale_10_y / 4 * 3);
-
-    input_m.setFont(font);
-    input_m.setString(std::format("{:.2f}", rocket_mass));
-    input_m.setCharacterSize(24);
-    input_m.setFillColor(sf::Color::Black);
-    input_m.setPosition(scale_100_x + scale_10_x, scale_100_y + scale_50_y + scale_10_y / 4 * 3);
+    text_init(start_button, font, "Start", 24, sf::Color::Black, {scale_10_x * 4 + scale_10_x / 10, scale_100_y * 7 + scale_10_y / 4 * 3});
+    text_init(stop_button, font, "Stop", 24, sf::Color::Black, {scale_100_x + scale_50_x + scale_10_x / 2, scale_100_y * 7 + scale_10_y / 4 * 3});
 }
 
 void Application::run() {
@@ -132,6 +112,8 @@ void Application::render() {
     window.draw(text_m);
     window.draw(input_F);
     window.draw(input_m);
+    window.draw(start_button);
+    window.draw(stop_button);
 
     window.display();
 }
