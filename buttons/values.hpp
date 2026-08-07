@@ -40,4 +40,6 @@ private:
     struct ShapeInfo F_value_down_info{F_value_down, 1, 0};
     struct ShapeInfo m_value_up_info{m_value_up, 2, 0};
     struct ShapeInfo m_value_down_info{m_value_down, 3, 0};
+    struct ShapeInfo start_button_info{start_button, 4, 0};
+    struct ShapeInfo stop_button_info{stop_button, 5, 0};
 };
