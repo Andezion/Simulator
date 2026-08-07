@@ -17,7 +17,7 @@ struct RectInfo {
 
 class Values {
 public:
-    Values(const RectInfo& F_info, const RectInfo& m_info);
+    Values(const RectInfo& F_info, const RectInfo& m_info, const RectInfo& start_info, const RectInfo& stop_info);
 
     void draw(sf::RenderWindow& window);
     void update_button_colors(sf::RenderWindow& window);

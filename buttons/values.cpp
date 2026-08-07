@@ -41,7 +41,7 @@ namespace {
     }
 }
 
-Values::Values(const RectInfo& F_info, const RectInfo& m_info) {
+Values::Values(const RectInfo& F_info, const RectInfo& m_info, const RectInfo& start_info, const RectInfo& stop_info) {
     init_panel(F_value, F_info);
     init_panel(m_value, m_info);
 

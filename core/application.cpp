@@ -24,7 +24,11 @@ Application::Application()
 
     RectInfo F_info{scale_100_x, scale_50_y, scale_100_x, scale_50_y};
     RectInfo m_info{scale_100_x, scale_50_y, scale_100_x, scale_100_y + scale_50_y};
-    values.emplace(F_info, m_info);
+
+    RectInfo start_info{scale_50_x, scale_10_y * 2, scale_50_x, scale_100_y * 10};
+    RectInfo stop_info{scale_50_x, scale_10_y * 2, scale_100_x, scale_100_y * 10};    
+
+    values.emplace(F_info, m_info, start_info, stop_info);
 
     rocket.emplace(scale_100_x / 8, scale_100_y / 4,
         main_frame->getPosition().first + 50.0f,
