@@ -75,6 +75,9 @@ void Values::draw(sf::RenderWindow& window) {
     window.draw(F_value_down);
     window.draw(m_value_up);
     window.draw(m_value_down);
+
+    window.draw(start_button);
+    window.draw(stop_button);
 }
 
 void Values::update_button_colors(sf::RenderWindow& window) {
