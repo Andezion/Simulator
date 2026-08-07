@@ -50,7 +50,7 @@ Application::Application()
     text_init(text_F, font, "F", 24, sf::Color::Black, {scale_100_x * 2 + scale_10_x * 3 / 2, scale_50_y + scale_10_y / 4 * 3});
     text_init(input_F, font, std::format("{:.2f}", rocket_thrust), 24, sf::Color::Black, {scale_100_x + scale_10_x, scale_50_y + scale_10_y / 4 * 3});
     text_init(text_m, font, "m", 24, sf::Color::Black, {scale_100_x * 2 + scale_10_x * 3 / 2, scale_100_y + scale_50_y + scale_10_y / 4 * 3});
-    
+    text_init(input_m, font, std::format("{:.2f}", rocket_mass), 24, sf::Color::Black, {scale_100_x + scale_10_x, scale_100_y + scale_50_y + scale_10_y / 4 * 3});
     // text_F.setFont(font);
     // text_F.setString("F");
     // text_F.setCharacterSize(24);
