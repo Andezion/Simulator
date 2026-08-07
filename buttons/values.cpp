@@ -7,12 +7,10 @@ namespace {
         if (type == 0) {
             panel.setFillColor(sf::Color(194, 194, 182));
         } else if (type == 1) {
-            panel.setFillColor(sf::Color::Green);
+            panel.setFillColor(sf::Color(94, 196, 85));
         } else {
-            panel.setFillColor(sf::Color::Red);
+            panel.setFillColor(sf::Color(196, 95, 85));
         }
-        
-        panel.setFillColor(sf::Color(194, 194, 182));
 
         panel.setPosition(info.pos_x, info.pos_y);
         panel.setOutlineColor(sf::Color::Black);
