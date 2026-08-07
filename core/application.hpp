@@ -25,6 +25,8 @@ private:
     sf::Text text_m;
     sf::Text input_F;
     sf::Text input_m;
+    sf::Text start_button;
+    sf::Text stop_button;
 
     std::optional<MainFrame> main_frame;
     std::optional<Values> values;
