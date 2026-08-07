@@ -24,7 +24,7 @@ namespace {
         triangle.setPoint(2, sf::Vector2f(info.pos_x / 4 * 3, info.pos_y + info.size_y / 3));
         triangle.setOutlineColor(sf::Color::Black);
         triangle.setOutlineThickness(1.0f);
-        triangle.setFillColor(sf::Color::Green);
+        // triangle.setFillColor(sf::Color(94, 196, 85));
     }
 
     void init_triangle_down(sf::ConvexShape& triangle, const RectInfo& info) {
@@ -34,7 +34,7 @@ namespace {
         triangle.setPoint(2, sf::Vector2f(info.pos_x / 2, info.pos_y + info.size_y));
         triangle.setOutlineColor(sf::Color::Black);
         triangle.setOutlineThickness(1.0f);
-        triangle.setFillColor(sf::Color::Red);
+        // triangle.setFillColor(sf::Color(196, 95, 85));
     }
 
     void update_button_color(struct ShapeInfo& info, sf::RenderWindow& window, sf::Color default_color) {
@@ -92,8 +92,8 @@ void Values::draw(sf::RenderWindow& window) {
 }
 
 void Values::update_button_colors(sf::RenderWindow& window) {
-    update_button_color(F_value_down_info, window, sf::Color::Green);
-    update_button_color(F_value_up_info, window, sf::Color::Red);
-    update_button_color(m_value_down_info, window, sf::Color::Green);
-    update_button_color(m_value_up_info, window, sf::Color::Red);
+    update_button_color(F_value_down_info, window, sf::Color(94, 196, 85));
+    update_button_color(F_value_up_info, window, sf::Color(196, 95, 85));
+    update_button_color(m_value_down_info, window, sf::Color(94, 196, 85));
+    update_button_color(m_value_up_info, window, sf::Color(196, 95, 85));
 }
