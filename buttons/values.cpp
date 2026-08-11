@@ -92,7 +92,7 @@ void Values::draw(sf::RenderWindow& window) {
 }
 
 void Values::update_button_colors(sf::RenderWindow& window) {
-    hover(start_button_info);
+    hover(start_button_info, window);
 
     update_button_color(F_value_down_info, window, sf::Color(94, 196, 85));
     update_button_color(F_value_up_info, window, sf::Color(196, 95, 85));
