@@ -35,7 +35,6 @@ namespace {
         triangle.setPoint(2, sf::Vector2f(info.pos_x / 2, info.pos_y + info.size_y));
         triangle.setOutlineColor(sf::Color::Black);
         triangle.setOutlineThickness(1.0f);
-        // triangle.setFillColor(sf::Color(196, 95, 85));
     }
 
     void update_button_color(struct ShapeInfo& info, sf::RenderWindow& window, sf::Color default_color) {
